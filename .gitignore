@@ -1,0 +1,36 @@
+# Local data, identity and preferences
+*.dat
+*.tmp
+*.json
+device.txt
+*.env
+*.pem
+*.key
+*.log
+# Models, camera samples and downloads
+*.onnx
+*.blob
+*.zip
+*.jpg
+*.mp4
+*.avi
+*.whl
+cache/
+# Windows builds and Python
+*.exe
+*.dll
+*.runtime/
+build*/
+dist/
+release*/
+.venv/
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+# Legacy setup and experiment scripts
+/download.py
+/models.py
+/benchmark.py
